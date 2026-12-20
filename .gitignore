@@ -1,0 +1,7 @@
+keys/
+build/
+bin/
+*.prg
+*.iq
+test/
+__pycache__/

@@ -1,0 +1,4 @@
+<properties>
+    <!-- 0=자동(시계 언어), 1..12=LangRes 언어 번호+1 -->
+    <property id="LabelLang" type="number">0</property>
+</properties>

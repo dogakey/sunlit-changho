@@ -1,0 +1,19 @@
+<settings>
+    <setting propertyKey="@Properties.LabelLang" title="@Strings.LabelLangTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.LangAuto</listEntry>
+            <listEntry value="1">@Strings.LangKor</listEntry>
+            <listEntry value="2">@Strings.LangEng</listEntry>
+            <listEntry value="3">@Strings.LangJpn</listEntry>
+            <listEntry value="4">@Strings.LangChs</listEntry>
+            <listEntry value="5">@Strings.LangCht</listEntry>
+            <listEntry value="6">@Strings.LangSpa</listEntry>
+            <listEntry value="7">@Strings.LangFre</listEntry>
+            <listEntry value="8">@Strings.LangDeu</listEntry>
+            <listEntry value="9">@Strings.LangIta</listEntry>
+            <listEntry value="10">@Strings.LangPor</listEntry>
+            <listEntry value="11">@Strings.LangRus</listEntry>
+            <listEntry value="12">@Strings.LangVie</listEntry>
+        </settingConfig>
+    </setting>
+</settings>

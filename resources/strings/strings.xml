@@ -1,0 +1,17 @@
+<strings>
+    <string id="AppName">볕 든 창호</string>
+    <string id="LabelLangTitle">Label language / 글자 언어</string>
+    <string id="LangAuto">Auto (watch language)</string>
+    <string id="LangKor">한국어</string>
+    <string id="LangEng">English</string>
+    <string id="LangJpn">日本語</string>
+    <string id="LangChs">简体中文</string>
+    <string id="LangCht">繁體中文</string>
+    <string id="LangSpa">Español</string>
+    <string id="LangFre">Français</string>
+    <string id="LangDeu">Deutsch</string>
+    <string id="LangIta">Italiano</string>
+    <string id="LangPor">Português</string>
+    <string id="LangRus">Русский</string>
+    <string id="LangVie">Tiếng Việt</string>
+</strings>

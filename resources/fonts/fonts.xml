@@ -1,0 +1,5 @@
+<fonts>
+    <font id="FontHanjiWd" filename="hanji_wd_27.fnt" antialias="true"/>
+    <font id="FontHanjiDig" filename="hanji_dig_31.fnt" antialias="true"/>
+    <font id="FontHanjiSeal" filename="hanji_seal_30.fnt" antialias="true"/>
+</fonts>

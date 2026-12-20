@@ -1,0 +1,5 @@
+<drawables>
+    <bitmap id="LauncherIcon" filename="launcher_icon.png"/>
+    <!-- 454x454 static background: hanji, blurred lattice and bamboo shadows, minute ticks -->
+    <bitmap id="BgChangho" filename="bg_changho.png" dithering="floyd_steinberg"/>
+</drawables>
